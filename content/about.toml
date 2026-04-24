@@ -3,9 +3,9 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Computational Physics",
-  "Mathematical Principles",
-  "Proof of Theorems"
+  "Controllable Video Generation",
+  "Fine-grained Human Motion Generation",
+  "Multimodal Agents"
 ]
 
 [[sections]]
@@ -19,11 +19,10 @@ id = "featured_publications"
 type = "publications"
 title = "Selected Publications"
 filter = "selected"
-limit = 5
+limit = 3
 
 [[sections]]
 id = "news"
 type = "list"
 title = "News"
 source = "news.toml"
-

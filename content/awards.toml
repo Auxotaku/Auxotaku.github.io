@@ -1,27 +1,27 @@
 type = "card"
 title = "Awards"
-description = "Honors and awards I have received."
+description = "Selected honors, awards, and recognitions."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "Grand Prize, Multi-Agent Track"
+subtitle = "National AI Application Scenario Innovation Challenge"
+date = "2026"
+content = "Won the top prize in the multi-agent track."
+
+[[items]]
+title = "Outstanding Graduate"
+subtitle = "Northwestern Polytechnical University"
 date = "2025"
-content = "Description of the award."
+content = "Recognized as an outstanding graduate at the university level."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2024"
-content = "Description of the award."
+title = "Outstanding Undergraduate Thesis"
+subtitle = "Northwestern Polytechnical University"
+date = "2025"
+content = "Undergraduate thesis project on character animation synthesis was recognized as an outstanding graduation project."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "First-Class Scholarship"
+subtitle = "Northwestern Polytechnical University"
 date = "2023"
-content = "Description of the award."
-
-[[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2022"
-content = "Description of the award."
+content = "Received the university first-class scholarship (top 5%)."

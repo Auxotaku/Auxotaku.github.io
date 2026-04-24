@@ -90,7 +90,7 @@ const en: LocaleMessages = {
     noResults: 'No publications found matching your criteria.',
     abstract: 'Abstract',
     bibtex: 'BibTeX',
-    code: 'Code',
+    code: 'Paper / Link',
   },
   footer: {
     lastUpdated: 'Last updated',
@@ -140,7 +140,7 @@ const zh: LocaleMessages = {
     noResults: '没有找到符合条件的论文。',
     abstract: '摘要',
     bibtex: 'BibTeX',
-    code: '代码',
+    code: '论文 / 链接',
   },
   footer: {
     lastUpdated: '最近更新',

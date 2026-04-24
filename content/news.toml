@@ -1,7 +1,15 @@
 [[news]]
-date = "2025-11"
-content = "Our work has been accepted by a prestigious journal 🎉"
+date = "2026-01"
+content = "Won the Grand Prize in the multi-agent track of the National AI Application Scenario Innovation Challenge."
 
 [[news]]
 date = "2025-09"
-content = "Starting my PhD at the University of Example"
+content = "Started my master's studies at the University of Science and Technology of China."
+
+[[news]]
+date = "2025-06"
+content = "Graduated from Northwestern Polytechnical University and received the Outstanding Graduate honor."
+
+[[news]]
+date = "2025-06"
+content = "Our paper FinePhys was presented at CVPR 2025."

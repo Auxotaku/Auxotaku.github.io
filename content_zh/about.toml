@@ -3,9 +3,9 @@ title = "关于我"
 
 [profile]
 research_interests = [
-  "计算物理",
-  "数学原理",
-  "定理证明"
+  "可控视频生成",
+  "细粒度人体动作生成",
+  "多模态智能体"
 ]
 
 [[sections]]
@@ -19,7 +19,7 @@ id = "featured_publications"
 type = "publications"
 title = "精选论文"
 filter = "selected"
-limit = 5
+limit = 3
 
 [[sections]]
 id = "news"
